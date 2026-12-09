@@ -1,16 +1,15 @@
-<h1 align="center">Mohammad Abou Ali</h1>
+<a href="https://mohammadabouali.vercel.app">
+  <img src="assets/hero.svg" width="100%" alt="Mohammad Abou Ali, محمد أبو علي. Full-stack web developer, Laravel and React / Angular, Beirut, Lebanon. Open to backend and full-stack roles.">
+</a>
 
-<p align="center">
-  Full-stack web developer · Laravel &amp; React / Angular · Beirut, Lebanon
+<br>
+
+<p>
+  <a href="mailto:mohammadabouali076@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" height="44" alt="Email: mohammadabouali076@gmail.com"></picture></a>
+  <a href="https://www.linkedin.com/in/mohammad-h-abou-ali"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" height="44" alt="LinkedIn: mohammad-h-abou-ali"></picture></a>
+  <a href="https://mohammadabouali.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><img src="assets/btn-portfolio-light.svg" height="44" alt="Portfolio: mohammadabouali.vercel.app"></picture></a>
+  <a href="https://github.com/Mohammadabouali-svg/Lebanon_tourism"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-project-dark.svg"><img src="assets/btn-project-light.svg" height="44" alt="Featured project: Lebanon_tourism"></picture></a>
 </p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/mohammad-h-abou-ali"><img src="https://img.shields.io/badge/LinkedIn-mohammad--h--abou--ali-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:mohammadabouali076@gmail.com"><img src="https://img.shields.io/badge/Email-mohammadabouali076%40gmail.com-1f2937?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/Mohammadabouali-svg/Lebanon_tourism"><img src="https://img.shields.io/badge/Featured-Lebanon__tourism-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Featured project"></a>
-</p>
-
----
 
 ```php
 <?php
@@ -44,7 +43,10 @@ class Developer extends Model
 }
 ```
 
-## About
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-about-dark.svg">
+  <img src="assets/h-about-light.svg" width="100%" alt="About">
+</picture>
 
 I build web applications end to end: the database schema, the API on top of it,
 and the interface people actually click. Most of my work lives in Laravel on the
@@ -54,9 +56,17 @@ I care about the unglamorous parts that decide whether an app holds up in
 production: correct money handling, safe concurrent writes, clear validation,
 and tests written before the feature, not after.
 
-## Featured project
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-project-dark.svg">
+  <img src="assets/h-project-light.svg" width="100%" alt="Featured project">
+</picture>
 
-### [Lebanon_tourism](https://github.com/Mohammadabouali-svg/Lebanon_tourism)
+<a href="https://github.com/Mohammadabouali-svg/Lebanon_tourism">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-dark.svg">
+  <img src="assets/project-light.svg" width="100%" alt="Lebanon_tourism. Load test: 10 travelers try 3 times each for a 15-seat departure. 15 confirmed, 15 refused, 0 overbooked.">
+</picture>
+</a>
 
 A tour booking platform for Lebanon. Travelers book and review tours, approved
 operators publish them, and admins moderate the whole thing.
@@ -71,16 +81,20 @@ operators publish them, and admins moderate the whole thing.
 
 Started as my final-year project and kept growing after graduation.
 
-## Tech I work with
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-tech-dark.svg">
+  <img src="assets/h-tech-light.svg" width="100%" alt="Tech I work with">
+</picture>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,js,ts,react,angular,nodejs,py&theme=dark" alt="Languages and frameworks">
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,docker,git,html,css,vscode&theme=dark" alt="Databases and tools">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tech-dark.svg">
+  <img src="assets/tech-light.svg" width="100%" alt="PHP, Laravel, JavaScript, TypeScript, React, Angular, Node.js, Python, PostgreSQL, MySQL, Docker, Git, HTML, CSS, VS Code">
+</picture>
 
-## Path so far
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-path-dark.svg">
+  <img src="assets/h-path-light.svg" width="100%" alt="Path so far">
+</picture>
 
 | When | What |
 |---|---|
@@ -89,7 +103,10 @@ Started as my final-year project and kept growing after graduation.
 | **Jun 2024 – Sep 2024** | Full-stack development intern at **Youbee**: Laravel + Angular modules, dashboards, auth flows, API integrations, query and controller optimisation |
 | **Sep 2022 – Jun 2025** | B.Sc. Computer Engineering, Lebanese International University |
 
-## What I'm good at
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-strengths-dark.svg">
+  <img src="assets/h-strengths-light.svg" width="100%" alt="What I'm good at">
+</picture>
 
 - **Turning a vague feature into a working one.** Plan the data model, write the
   API, wire the UI, then debug until it behaves.
@@ -98,8 +115,25 @@ Started as my final-year project and kept growing after graduation.
 - **Working in a team's codebase.** Git branches, code review, agile tickets,
   and asking the right question early instead of guessing.
 
-## Get in touch
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-contact-dark.svg">
+  <img src="assets/h-contact-light.svg" width="100%" alt="Get in touch">
+</picture>
 
 Open to full-stack and back-end roles, internships, and freelance work.
 The quickest way to reach me is [email](mailto:mohammadabouali076@gmail.com)
 or [LinkedIn](https://www.linkedin.com/in/mohammad-h-abou-ali).
+
+<p>
+  <a href="mailto:mohammadabouali076@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" height="44" alt="Email: mohammadabouali076@gmail.com"></picture></a>
+  <a href="https://www.linkedin.com/in/mohammad-h-abou-ali"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" height="44" alt="LinkedIn: mohammad-h-abou-ali"></picture></a>
+  <a href="https://mohammadabouali.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><img src="assets/btn-portfolio-light.svg" height="44" alt="Portfolio: mohammadabouali.vercel.app"></picture></a>
+  <a href="https://github.com/Mohammadabouali-svg/Lebanon_tourism"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-project-dark.svg"><img src="assets/btn-project-light.svg" height="44" alt="Featured project: Lebanon_tourism"></picture></a>
+</p>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img src="assets/footer-light.svg" width="100%" alt="Mohammad Abou Ali, Beirut, Lebanon">
+</picture>
