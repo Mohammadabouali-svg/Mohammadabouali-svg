@@ -5,10 +5,7 @@
 <br>
 
 <p>
-  <a href="mailto:mohammadabouali076@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" height="44" alt="Email: mohammadabouali076@gmail.com"></picture></a>
-  <a href="https://www.linkedin.com/in/mohammad-h-abou-ali"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" height="44" alt="LinkedIn: mohammad-h-abou-ali"></picture></a>
-  <a href="https://mohammadabouali.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><img src="assets/btn-portfolio-light.svg" height="44" alt="Portfolio: mohammadabouali.vercel.app"></picture></a>
-  <a href="https://github.com/Mohammadabouali-svg/Lebanon_tourism"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-project-dark.svg"><img src="assets/btn-project-light.svg" height="44" alt="Featured project: Lebanon_tourism"></picture></a>
+  <a href="mailto:mohammadabouali076@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" height="30" alt="Email: mohammadabouali076@gmail.com"></picture></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/mohammad-h-abou-ali"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" height="30" alt="LinkedIn: mohammad-h-abou-ali"></picture></a> &nbsp;·&nbsp; <a href="https://mohammadabouali.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><img src="assets/btn-portfolio-light.svg" height="30" alt="Portfolio: mohammadabouali.vercel.app"></picture></a> &nbsp;·&nbsp; <a href="https://github.com/Mohammadabouali-svg/Lebanon_tourism"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-project-dark.svg"><img src="assets/btn-project-light.svg" height="30" alt="Featured project: Lebanon_tourism"></picture></a>
 </p>
 
 ```php
@@ -125,10 +122,7 @@ The quickest way to reach me is [email](mailto:mohammadabouali076@gmail.com)
 or [LinkedIn](https://www.linkedin.com/in/mohammad-h-abou-ali).
 
 <p>
-  <a href="mailto:mohammadabouali076@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" height="44" alt="Email: mohammadabouali076@gmail.com"></picture></a>
-  <a href="https://www.linkedin.com/in/mohammad-h-abou-ali"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" height="44" alt="LinkedIn: mohammad-h-abou-ali"></picture></a>
-  <a href="https://mohammadabouali.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><img src="assets/btn-portfolio-light.svg" height="44" alt="Portfolio: mohammadabouali.vercel.app"></picture></a>
-  <a href="https://github.com/Mohammadabouali-svg/Lebanon_tourism"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-project-dark.svg"><img src="assets/btn-project-light.svg" height="44" alt="Featured project: Lebanon_tourism"></picture></a>
+  <a href="mailto:mohammadabouali076@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" height="30" alt="Email: mohammadabouali076@gmail.com"></picture></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/mohammad-h-abou-ali"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" height="30" alt="LinkedIn: mohammad-h-abou-ali"></picture></a> &nbsp;·&nbsp; <a href="https://mohammadabouali.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><img src="assets/btn-portfolio-light.svg" height="30" alt="Portfolio: mohammadabouali.vercel.app"></picture></a> &nbsp;·&nbsp; <a href="https://github.com/Mohammadabouali-svg/Lebanon_tourism"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-project-dark.svg"><img src="assets/btn-project-light.svg" height="30" alt="Featured project: Lebanon_tourism"></picture></a>
 </p>
 
 <br>
